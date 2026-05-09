@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "env": {
+    "NEXT_PUBLIC_IDENTITY_SERVER_URL": "https://api.stemify.site",
+    "NEXT_PUBLIC_API_URL": "https://api.stemify.site",
+    "NEXT_PUBLIC_CLIENT_ID": "stemify-web-client",
+    "NEXT_PUBLIC_SCOPES": "openid profile email offline_access roles"
+  }
+}
